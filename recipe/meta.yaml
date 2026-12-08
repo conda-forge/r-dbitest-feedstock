@@ -1,4 +1,4 @@
-{% set version = "1.9.0" %}
+{% set version = "1.9.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/DBItest_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/DBItest/DBItest_{{ version }}.tar.gz
-  sha256: 2f2b0a41a1a280192ccf07568ac8519d2a09bfa0aaae0cb38a67f5a5ef8d8b9b
+  sha256: 27165e08bdfa304aedecbafc535c38dec1b13741b3807aa719795368e07f69ac
 
 build:
   number: 0
