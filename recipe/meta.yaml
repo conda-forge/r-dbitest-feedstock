@@ -3,7 +3,7 @@
 
 package:
   name: r-dbitest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 27165e08bdfa304aedecbafc535c38dec1b13741b3807aa719795368e07f69ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
